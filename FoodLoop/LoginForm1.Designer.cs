@@ -50,7 +50,7 @@
             this.pnlBrand.BackColor = System.Drawing.Color.LightGreen;
             this.pnlBrand.Controls.Add(this.picBrand);
             this.pnlBrand.Location = new System.Drawing.Point(0, 0);
-            this.pnlBrand.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlBrand.Margin = new System.Windows.Forms.Padding(4);
             this.pnlBrand.Name = "pnlBrand";
             this.pnlBrand.Size = new System.Drawing.Size(440, 862);
             this.pnlBrand.TabIndex = 0;
@@ -60,7 +60,7 @@
             this.picBrand.Dock = System.Windows.Forms.DockStyle.Fill;
             this.picBrand.Image = global::FoodLoop.Properties.Resources.login;
             this.picBrand.Location = new System.Drawing.Point(0, 0);
-            this.picBrand.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.picBrand.Margin = new System.Windows.Forms.Padding(4);
             this.picBrand.Name = "picBrand";
             this.picBrand.Size = new System.Drawing.Size(440, 862);
             this.picBrand.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -106,7 +106,7 @@
             this.txtEmail.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtEmail.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtEmail.Location = new System.Drawing.Point(552, 199);
-            this.txtEmail.Margin = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.txtEmail.Margin = new System.Windows.Forms.Padding(5);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.PlaceholderText = "Email Address";
             this.txtEmail.SelectedText = "";
@@ -125,7 +125,7 @@
             this.txtPassword.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.txtPassword.DisabledState.PlaceholderForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(138)))), ((int)(((byte)(138)))), ((int)(((byte)(138)))));
             this.txtPassword.FocusedState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
-            this.txtPassword.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtPassword.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.txtPassword.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtPassword.Location = new System.Drawing.Point(552, 316);
             this.txtPassword.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
@@ -147,7 +147,7 @@
             this.chkRememberMe.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkRememberMe.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.chkRememberMe.Location = new System.Drawing.Point(552, 444);
-            this.chkRememberMe.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.chkRememberMe.Margin = new System.Windows.Forms.Padding(4);
             this.chkRememberMe.Name = "chkRememberMe";
             this.chkRememberMe.Size = new System.Drawing.Size(172, 32);
             this.chkRememberMe.TabIndex = 5;
@@ -180,7 +180,7 @@
             this.btnLogin.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLogin.ForeColor = System.Drawing.Color.White;
             this.btnLogin.Location = new System.Drawing.Point(612, 528);
-            this.btnLogin.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnLogin.Margin = new System.Windows.Forms.Padding(4);
             this.btnLogin.Name = "btnLogin";
             this.btnLogin.Size = new System.Drawing.Size(533, 74);
             this.btnLogin.TabIndex = 7;
@@ -203,7 +203,7 @@
             // 
             this.pnlLineLeft.BackColor = System.Drawing.Color.LightGray;
             this.pnlLineLeft.Location = new System.Drawing.Point(511, 663);
-            this.pnlLineLeft.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlLineLeft.Margin = new System.Windows.Forms.Padding(4);
             this.pnlLineLeft.Name = "pnlLineLeft";
             this.pnlLineLeft.Size = new System.Drawing.Size(320, 1);
             this.pnlLineLeft.TabIndex = 9;
@@ -212,7 +212,7 @@
             // 
             this.pnlLineRight.BackColor = System.Drawing.Color.LightGray;
             this.pnlLineRight.Location = new System.Drawing.Point(983, 663);
-            this.pnlLineRight.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pnlLineRight.Margin = new System.Windows.Forms.Padding(4);
             this.pnlLineRight.Name = "pnlLineRight";
             this.pnlLineRight.Size = new System.Drawing.Size(320, 1);
             this.pnlLineRight.TabIndex = 10;
@@ -230,7 +230,7 @@
             this.btnCreateAccount.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnCreateAccount.ForeColor = System.Drawing.Color.DarkGreen;
             this.btnCreateAccount.Location = new System.Drawing.Point(612, 716);
-            this.btnCreateAccount.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnCreateAccount.Margin = new System.Windows.Forms.Padding(4);
             this.btnCreateAccount.Name = "btnCreateAccount";
             this.btnCreateAccount.Size = new System.Drawing.Size(533, 68);
             this.btnCreateAccount.TabIndex = 11;
@@ -256,7 +256,7 @@
             this.Controls.Add(this.lbWelcome);
             this.Controls.Add(this.pnlBrand);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.MaximizeBox = false;
             this.Name = "LoginForm1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
