@@ -70,12 +70,12 @@
             // lblCreateAccount
             // 
             this.lblCreateAccount.AutoSize = true;
-            this.lblCreateAccount.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCreateAccount.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCreateAccount.ForeColor = System.Drawing.Color.DarkGreen;
             this.lblCreateAccount.Location = new System.Drawing.Point(717, 42);
             this.lblCreateAccount.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCreateAccount.Name = "lblCreateAccount";
-            this.lblCreateAccount.Size = new System.Drawing.Size(311, 54);
+            this.lblCreateAccount.Size = new System.Drawing.Size(287, 50);
             this.lblCreateAccount.TabIndex = 1;
             this.lblCreateAccount.Text = "Create Account";
             // 
