@@ -16,7 +16,7 @@ namespace FoodLoop
             }
 
             UserStore.Users.Add(newUser);
-
+            UserStore.SaveUsers();
             return true;
         }
 

@@ -99,9 +99,8 @@
             this.pnlNavbar.Controls.Add(this.lblTagLine);
             this.pnlNavbar.Controls.Add(this.lblLogo);
             this.pnlNavbar.Location = new System.Drawing.Point(0, 0);
-            this.pnlNavbar.Margin = new System.Windows.Forms.Padding(6);
             this.pnlNavbar.Name = "pnlNavbar";
-            this.pnlNavbar.Size = new System.Drawing.Size(2372, 232);
+            this.pnlNavbar.Size = new System.Drawing.Size(1186, 120);
             this.pnlNavbar.TabIndex = 0;
             // 
             // guna2CirclePictureBox1
@@ -109,10 +108,11 @@
             this.guna2CirclePictureBox1.BackColor = System.Drawing.Color.Transparent;
             this.guna2CirclePictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2CirclePictureBox1.Image")));
             this.guna2CirclePictureBox1.ImageRotate = 0F;
-            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(18, 35);
+            this.guna2CirclePictureBox1.Location = new System.Drawing.Point(9, 18);
+            this.guna2CirclePictureBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.guna2CirclePictureBox1.Name = "guna2CirclePictureBox1";
             this.guna2CirclePictureBox1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
-            this.guna2CirclePictureBox1.Size = new System.Drawing.Size(108, 75);
+            this.guna2CirclePictureBox1.Size = new System.Drawing.Size(54, 39);
             this.guna2CirclePictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.guna2CirclePictureBox1.TabIndex = 10;
             this.guna2CirclePictureBox1.TabStop = false;
@@ -123,19 +123,22 @@
             this.guna2Panel3.BorderRadius = 10;
             this.guna2Panel3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(161)))), ((int)(((byte)(90)))));
             this.guna2Panel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(161)))), ((int)(((byte)(90)))));
-            this.guna2Panel3.Location = new System.Drawing.Point(130, 112);
+            this.guna2Panel3.Location = new System.Drawing.Point(58, 65);
+            this.guna2Panel3.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.guna2Panel3.Name = "guna2Panel3";
-            this.guna2Panel3.Size = new System.Drawing.Size(345, 10);
+            this.guna2Panel3.Size = new System.Drawing.Size(195, 5);
             this.guna2Panel3.TabIndex = 9;
             // 
             // guna2HtmlLabel12
             // 
+            this.guna2HtmlLabel12.AutoSize = false;
             this.guna2HtmlLabel12.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel12.Font = new System.Drawing.Font("Century Gothic", 21.9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2HtmlLabel12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(161)))), ((int)(((byte)(90)))));
-            this.guna2HtmlLabel12.Location = new System.Drawing.Point(309, 26);
+            this.guna2HtmlLabel12.Location = new System.Drawing.Point(171, 13);
+            this.guna2HtmlLabel12.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.guna2HtmlLabel12.Name = "guna2HtmlLabel12";
-            this.guna2HtmlLabel12.Size = new System.Drawing.Size(177, 87);
+            this.guna2HtmlLabel12.Size = new System.Drawing.Size(200, 60);
             this.guna2HtmlLabel12.TabIndex = 8;
             this.guna2HtmlLabel12.Text = "Loop";
             this.guna2HtmlLabel12.Click += new System.EventHandler(this.guna2HtmlLabel12_Click);
@@ -150,10 +153,9 @@
             this.btnMission.FillColor = System.Drawing.Color.LightGreen;
             this.btnMission.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnMission.ForeColor = System.Drawing.Color.DarkGreen;
-            this.btnMission.Location = new System.Drawing.Point(1788, 62);
-            this.btnMission.Margin = new System.Windows.Forms.Padding(6);
+            this.btnMission.Location = new System.Drawing.Point(923, 32);
             this.btnMission.Name = "btnMission";
-            this.btnMission.Size = new System.Drawing.Size(320, 78);
+            this.btnMission.Size = new System.Drawing.Size(208, 40);
             this.btnMission.TabIndex = 5;
             this.btnMission.Text = "Our Mission";
             this.btnMission.Click += new System.EventHandler(this.guna2Button4_Click);
@@ -170,10 +172,9 @@
             this.btnHowItWorks.FillColor = System.Drawing.Color.LightGreen;
             this.btnHowItWorks.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnHowItWorks.ForeColor = System.Drawing.Color.DarkGreen;
-            this.btnHowItWorks.Location = new System.Drawing.Point(1395, 62);
-            this.btnHowItWorks.Margin = new System.Windows.Forms.Padding(6);
+            this.btnHowItWorks.Location = new System.Drawing.Point(698, 32);
             this.btnHowItWorks.Name = "btnHowItWorks";
-            this.btnHowItWorks.Size = new System.Drawing.Size(320, 78);
+            this.btnHowItWorks.Size = new System.Drawing.Size(207, 40);
             this.btnHowItWorks.TabIndex = 4;
             this.btnHowItWorks.Text = "How It Works";
             this.btnHowItWorks.Click += new System.EventHandler(this.guna2Button3_Click);
@@ -188,10 +189,9 @@
             this.btnAbout.FillColor = System.Drawing.Color.LightGreen;
             this.btnAbout.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnAbout.ForeColor = System.Drawing.Color.DarkGreen;
-            this.btnAbout.Location = new System.Drawing.Point(1000, 62);
-            this.btnAbout.Margin = new System.Windows.Forms.Padding(6);
+            this.btnAbout.Location = new System.Drawing.Point(500, 32);
             this.btnAbout.Name = "btnAbout";
-            this.btnAbout.Size = new System.Drawing.Size(320, 78);
+            this.btnAbout.Size = new System.Drawing.Size(185, 40);
             this.btnAbout.TabIndex = 3;
             this.btnAbout.Text = "About Us";
             this.btnAbout.Click += new System.EventHandler(this.btnAbout_Click);
@@ -206,10 +206,9 @@
             this.btnHome.FillColor = System.Drawing.Color.LightGreen;
             this.btnHome.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnHome.ForeColor = System.Drawing.Color.DarkGreen;
-            this.btnHome.Location = new System.Drawing.Point(608, 62);
-            this.btnHome.Margin = new System.Windows.Forms.Padding(6);
+            this.btnHome.Location = new System.Drawing.Point(355, 32);
             this.btnHome.Name = "btnHome";
-            this.btnHome.Size = new System.Drawing.Size(320, 78);
+            this.btnHome.Size = new System.Drawing.Size(125, 40);
             this.btnHome.TabIndex = 2;
             this.btnHome.Text = "Home";
             this.btnHome.Click += new System.EventHandler(this.btnHome_Click);
@@ -220,10 +219,9 @@
             this.lblTagLine.BackColor = System.Drawing.Color.Transparent;
             this.lblTagLine.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTagLine.ForeColor = System.Drawing.Color.Gray;
-            this.lblTagLine.Location = new System.Drawing.Point(24, 163);
-            this.lblTagLine.Margin = new System.Windows.Forms.Padding(6);
+            this.lblTagLine.Location = new System.Drawing.Point(58, 78);
             this.lblTagLine.Name = "lblTagLine";
-            this.lblTagLine.Size = new System.Drawing.Size(540, 52);
+            this.lblTagLine.Size = new System.Drawing.Size(270, 27);
             this.lblTagLine.TabIndex = 1;
             this.lblTagLine.Text = "\tShare • Reduce • Care";
             this.lblTagLine.Click += new System.EventHandler(this.lblTagLine_Click);
@@ -234,10 +232,9 @@
             this.lblLogo.BackColor = System.Drawing.Color.Transparent;
             this.lblLogo.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblLogo.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblLogo.Location = new System.Drawing.Point(117, 13);
-            this.lblLogo.Margin = new System.Windows.Forms.Padding(6);
+            this.lblLogo.Location = new System.Drawing.Point(58, 7);
             this.lblLogo.Name = "lblLogo";
-            this.lblLogo.Size = new System.Drawing.Size(206, 145);
+            this.lblLogo.Size = new System.Drawing.Size(159, 75);
             this.lblLogo.TabIndex = 0;
             this.lblLogo.Text = "Food";
             this.lblLogo.Click += new System.EventHandler(this.lblLogo_Click);
@@ -249,10 +246,9 @@
             this.pnlHero.Controls.Add(this.btnGetStarted);
             this.pnlHero.Controls.Add(this.lblHeroDescription);
             this.pnlHero.Controls.Add(this.guna2HtmlLabel1);
-            this.pnlHero.Location = new System.Drawing.Point(0, 244);
-            this.pnlHero.Margin = new System.Windows.Forms.Padding(6);
+            this.pnlHero.Location = new System.Drawing.Point(0, 126);
             this.pnlHero.Name = "pnlHero";
-            this.pnlHero.Size = new System.Drawing.Size(2378, 637);
+            this.pnlHero.Size = new System.Drawing.Size(1189, 329);
             this.pnlHero.TabIndex = 1;
             // 
             // lblHeroNote
@@ -261,10 +257,9 @@
             this.lblHeroNote.BackColor = System.Drawing.Color.Transparent;
             this.lblHeroNote.Font = new System.Drawing.Font("Segoe UI", 10.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblHeroNote.ForeColor = System.Drawing.Color.Green;
-            this.lblHeroNote.Location = new System.Drawing.Point(968, 433);
-            this.lblHeroNote.Margin = new System.Windows.Forms.Padding(6);
+            this.lblHeroNote.Location = new System.Drawing.Point(484, 223);
             this.lblHeroNote.Name = "lblHeroNote";
-            this.lblHeroNote.Size = new System.Drawing.Size(674, 74);
+            this.lblHeroNote.Size = new System.Drawing.Size(337, 38);
             this.lblHeroNote.TabIndex = 3;
             this.lblHeroNote.Text = "Join us in reducing food waste!";
             this.lblHeroNote.Click += new System.EventHandler(this.lblHeroNote_Click);
@@ -280,10 +275,9 @@
             this.btnGetStarted.FillColor = System.Drawing.Color.DarkGreen;
             this.btnGetStarted.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnGetStarted.ForeColor = System.Drawing.Color.White;
-            this.btnGetStarted.Location = new System.Drawing.Point(988, 506);
-            this.btnGetStarted.Margin = new System.Windows.Forms.Padding(6);
+            this.btnGetStarted.Location = new System.Drawing.Point(494, 261);
             this.btnGetStarted.Name = "btnGetStarted";
-            this.btnGetStarted.Size = new System.Drawing.Size(466, 93);
+            this.btnGetStarted.Size = new System.Drawing.Size(233, 48);
             this.btnGetStarted.TabIndex = 2;
             this.btnGetStarted.Text = "Get Started";
             this.btnGetStarted.Click += new System.EventHandler(this.btnGetStarted_Click);
@@ -294,10 +288,9 @@
             this.lblHeroDescription.BackColor = System.Drawing.Color.Transparent;
             this.lblHeroDescription.Font = new System.Drawing.Font("Segoe UI Semibold", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblHeroDescription.ForeColor = System.Drawing.Color.Green;
-            this.lblHeroDescription.Location = new System.Drawing.Point(542, 265);
-            this.lblHeroDescription.Margin = new System.Windows.Forms.Padding(6);
+            this.lblHeroDescription.Location = new System.Drawing.Point(271, 137);
             this.lblHeroDescription.Name = "lblHeroDescription";
-            this.lblHeroDescription.Size = new System.Drawing.Size(1780, 176);
+            this.lblHeroDescription.Size = new System.Drawing.Size(890, 91);
             this.lblHeroDescription.TabIndex = 1;
             this.lblHeroDescription.Text = "Connecting people to share surplus food and reduce waste.\r\n Together,\r\n we can ma" +
     "ke a difference.";
@@ -309,10 +302,9 @@
             this.guna2HtmlLabel1.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel1.Font = new System.Drawing.Font("Segoe UI", 28.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2HtmlLabel1.ForeColor = System.Drawing.Color.DarkGreen;
-            this.guna2HtmlLabel1.Location = new System.Drawing.Point(542, 89);
-            this.guna2HtmlLabel1.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel1.Location = new System.Drawing.Point(271, 46);
             this.guna2HtmlLabel1.Name = "guna2HtmlLabel1";
-            this.guna2HtmlLabel1.Size = new System.Drawing.Size(1796, 165);
+            this.guna2HtmlLabel1.Size = new System.Drawing.Size(898, 85);
             this.guna2HtmlLabel1.TabIndex = 0;
             this.guna2HtmlLabel1.Text = "Save Food. Share Goodness.";
             // 
@@ -323,10 +315,9 @@
             this.pnlAbout.Controls.Add(this.pnlWasteCard);
             this.pnlAbout.Controls.Add(this.lblAboutDescription);
             this.pnlAbout.Controls.Add(this.lblAboutTitle);
-            this.pnlAbout.Location = new System.Drawing.Point(0, 893);
-            this.pnlAbout.Margin = new System.Windows.Forms.Padding(6);
+            this.pnlAbout.Location = new System.Drawing.Point(0, 461);
             this.pnlAbout.Name = "pnlAbout";
-            this.pnlAbout.Size = new System.Drawing.Size(2372, 560);
+            this.pnlAbout.Size = new System.Drawing.Size(1186, 289);
             this.pnlAbout.TabIndex = 2;
             // 
             // guna2Panel2
@@ -335,10 +326,9 @@
             this.guna2Panel2.BorderRadius = 12;
             this.guna2Panel2.Controls.Add(this.guna2HtmlLabel4);
             this.guna2Panel2.Controls.Add(this.guna2HtmlLabel5);
-            this.guna2Panel2.Location = new System.Drawing.Point(1700, 320);
-            this.guna2Panel2.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2Panel2.Location = new System.Drawing.Point(850, 165);
             this.guna2Panel2.Name = "guna2Panel2";
-            this.guna2Panel2.Size = new System.Drawing.Size(622, 207);
+            this.guna2Panel2.Size = new System.Drawing.Size(311, 107);
             this.guna2Panel2.TabIndex = 4;
             // 
             // guna2HtmlLabel4
@@ -346,10 +336,9 @@
             this.guna2HtmlLabel4.AutoSize = false;
             this.guna2HtmlLabel4.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel4.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel4.Location = new System.Drawing.Point(6, 76);
-            this.guna2HtmlLabel4.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel4.Location = new System.Drawing.Point(14, 36);
             this.guna2HtmlLabel4.Name = "guna2HtmlLabel4";
-            this.guna2HtmlLabel4.Size = new System.Drawing.Size(588, 143);
+            this.guna2HtmlLabel4.Size = new System.Drawing.Size(294, 74);
             this.guna2HtmlLabel4.TabIndex = 1;
             this.guna2HtmlLabel4.Text = "Make a positive impact on our planet.";
             // 
@@ -359,10 +348,9 @@
             this.guna2HtmlLabel5.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel5.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2HtmlLabel5.ForeColor = System.Drawing.Color.DarkGreen;
-            this.guna2HtmlLabel5.Location = new System.Drawing.Point(28, 6);
-            this.guna2HtmlLabel5.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel5.Location = new System.Drawing.Point(14, 3);
             this.guna2HtmlLabel5.Name = "guna2HtmlLabel5";
-            this.guna2HtmlLabel5.Size = new System.Drawing.Size(560, 58);
+            this.guna2HtmlLabel5.Size = new System.Drawing.Size(280, 30);
             this.guna2HtmlLabel5.TabIndex = 0;
             this.guna2HtmlLabel5.Text = "Protect the Environment";
             // 
@@ -372,10 +360,9 @@
             this.guna2Panel1.BorderRadius = 12;
             this.guna2Panel1.Controls.Add(this.guna2HtmlLabel2);
             this.guna2Panel1.Controls.Add(this.guna2HtmlLabel3);
-            this.guna2Panel1.Location = new System.Drawing.Point(840, 320);
-            this.guna2Panel1.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2Panel1.Location = new System.Drawing.Point(420, 165);
             this.guna2Panel1.Name = "guna2Panel1";
-            this.guna2Panel1.Size = new System.Drawing.Size(650, 202);
+            this.guna2Panel1.Size = new System.Drawing.Size(325, 104);
             this.guna2Panel1.TabIndex = 3;
             this.guna2Panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.guna2Panel1_Paint);
             // 
@@ -384,10 +371,9 @@
             this.guna2HtmlLabel2.AutoSize = false;
             this.guna2HtmlLabel2.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel2.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel2.Location = new System.Drawing.Point(24, 76);
-            this.guna2HtmlLabel2.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel2.Location = new System.Drawing.Point(12, 39);
             this.guna2HtmlLabel2.Name = "guna2HtmlLabel2";
-            this.guna2HtmlLabel2.Size = new System.Drawing.Size(626, 138);
+            this.guna2HtmlLabel2.Size = new System.Drawing.Size(313, 71);
             this.guna2HtmlLabel2.TabIndex = 1;
             this.guna2HtmlLabel2.Text = "Connect people through food sharing.";
             // 
@@ -397,10 +383,9 @@
             this.guna2HtmlLabel3.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2HtmlLabel3.ForeColor = System.Drawing.Color.DarkGreen;
-            this.guna2HtmlLabel3.Location = new System.Drawing.Point(16, 6);
-            this.guna2HtmlLabel3.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel3.Location = new System.Drawing.Point(8, 3);
             this.guna2HtmlLabel3.Name = "guna2HtmlLabel3";
-            this.guna2HtmlLabel3.Size = new System.Drawing.Size(634, 58);
+            this.guna2HtmlLabel3.Size = new System.Drawing.Size(317, 30);
             this.guna2HtmlLabel3.TabIndex = 0;
             this.guna2HtmlLabel3.Text = "Support the Community";
             // 
@@ -410,10 +395,9 @@
             this.pnlWasteCard.BorderRadius = 12;
             this.pnlWasteCard.Controls.Add(this.lblWasteCardDescription);
             this.pnlWasteCard.Controls.Add(this.lblWasteCardTitle);
-            this.pnlWasteCard.Location = new System.Drawing.Point(68, 320);
-            this.pnlWasteCard.Margin = new System.Windows.Forms.Padding(6);
+            this.pnlWasteCard.Location = new System.Drawing.Point(34, 165);
             this.pnlWasteCard.Name = "pnlWasteCard";
-            this.pnlWasteCard.Size = new System.Drawing.Size(532, 202);
+            this.pnlWasteCard.Size = new System.Drawing.Size(266, 104);
             this.pnlWasteCard.TabIndex = 2;
             // 
             // lblWasteCardDescription
@@ -421,12 +405,12 @@
             this.lblWasteCardDescription.AutoSize = false;
             this.lblWasteCardDescription.BackColor = System.Drawing.Color.Transparent;
             this.lblWasteCardDescription.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblWasteCardDescription.Location = new System.Drawing.Point(4, 75);
-            this.lblWasteCardDescription.Margin = new System.Windows.Forms.Padding(6);
+            this.lblWasteCardDescription.Location = new System.Drawing.Point(8, 36);
             this.lblWasteCardDescription.Name = "lblWasteCardDescription";
-            this.lblWasteCardDescription.Size = new System.Drawing.Size(522, 132);
+            this.lblWasteCardDescription.Size = new System.Drawing.Size(261, 68);
             this.lblWasteCardDescription.TabIndex = 1;
             this.lblWasteCardDescription.Text = "Give surplus food a second chance.";
+            this.lblWasteCardDescription.Click += new System.EventHandler(this.lblWasteCardDescription_Click);
             // 
             // lblWasteCardTitle
             // 
@@ -434,10 +418,9 @@
             this.lblWasteCardTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblWasteCardTitle.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblWasteCardTitle.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblWasteCardTitle.Location = new System.Drawing.Point(6, 6);
-            this.lblWasteCardTitle.Margin = new System.Windows.Forms.Padding(6);
+            this.lblWasteCardTitle.Location = new System.Drawing.Point(10, 3);
             this.lblWasteCardTitle.Name = "lblWasteCardTitle";
-            this.lblWasteCardTitle.Size = new System.Drawing.Size(526, 58);
+            this.lblWasteCardTitle.Size = new System.Drawing.Size(263, 30);
             this.lblWasteCardTitle.TabIndex = 0;
             this.lblWasteCardTitle.Text = "Reduce Food Waste";
             this.lblWasteCardTitle.Click += new System.EventHandler(this.lblWasteCardTitle_Click);
@@ -448,10 +431,9 @@
             this.lblAboutDescription.BackColor = System.Drawing.Color.Transparent;
             this.lblAboutDescription.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAboutDescription.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblAboutDescription.Location = new System.Drawing.Point(78, 120);
-            this.lblAboutDescription.Margin = new System.Windows.Forms.Padding(6);
+            this.lblAboutDescription.Location = new System.Drawing.Point(39, 62);
             this.lblAboutDescription.Name = "lblAboutDescription";
-            this.lblAboutDescription.Size = new System.Drawing.Size(1732, 194);
+            this.lblAboutDescription.Size = new System.Drawing.Size(866, 100);
             this.lblAboutDescription.TabIndex = 1;
             this.lblAboutDescription.Text = resources.GetString("lblAboutDescription.Text");
             this.lblAboutDescription.Click += new System.EventHandler(this.guna2HtmlLabel2_Click);
@@ -462,10 +444,9 @@
             this.lblAboutTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblAboutTitle.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAboutTitle.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblAboutTitle.Location = new System.Drawing.Point(140, 0);
-            this.lblAboutTitle.Margin = new System.Windows.Forms.Padding(6);
+            this.lblAboutTitle.Location = new System.Drawing.Point(70, 0);
             this.lblAboutTitle.Name = "lblAboutTitle";
-            this.lblAboutTitle.Size = new System.Drawing.Size(1230, 108);
+            this.lblAboutTitle.Size = new System.Drawing.Size(615, 69);
             this.lblAboutTitle.TabIndex = 0;
             this.lblAboutTitle.Text = "What is FoodLoop?";
             this.lblAboutTitle.Click += new System.EventHandler(this.lblAboutTitle_Click);
@@ -477,10 +458,9 @@
             this.pnlFoodOptions.Controls.Add(this.btnReceiveFood);
             this.pnlFoodOptions.Controls.Add(this.btnDonateFood);
             this.pnlFoodOptions.Controls.Add(this.lblFoodOptionsTitle);
-            this.pnlFoodOptions.Location = new System.Drawing.Point(0, 1465);
-            this.pnlFoodOptions.Margin = new System.Windows.Forms.Padding(6);
+            this.pnlFoodOptions.Location = new System.Drawing.Point(0, 756);
             this.pnlFoodOptions.Name = "pnlFoodOptions";
-            this.pnlFoodOptions.Size = new System.Drawing.Size(2378, 434);
+            this.pnlFoodOptions.Size = new System.Drawing.Size(1189, 224);
             this.pnlFoodOptions.TabIndex = 5;
             // 
             // lblFoodOptionsDescription
@@ -489,10 +469,9 @@
             this.lblFoodOptionsDescription.BackColor = System.Drawing.Color.Transparent;
             this.lblFoodOptionsDescription.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFoodOptionsDescription.ForeColor = System.Drawing.Color.Green;
-            this.lblFoodOptionsDescription.Location = new System.Drawing.Point(140, 186);
-            this.lblFoodOptionsDescription.Margin = new System.Windows.Forms.Padding(6);
+            this.lblFoodOptionsDescription.Location = new System.Drawing.Point(70, 96);
             this.lblFoodOptionsDescription.Name = "lblFoodOptionsDescription";
-            this.lblFoodOptionsDescription.Size = new System.Drawing.Size(2100, 89);
+            this.lblFoodOptionsDescription.Size = new System.Drawing.Size(1050, 46);
             this.lblFoodOptionsDescription.TabIndex = 5;
             this.lblFoodOptionsDescription.Text = "Whether you want to share food or receive support, FoodLoop brings us together.";
             this.lblFoodOptionsDescription.Click += new System.EventHandler(this.lblFoodOptionsDescription_Click);
@@ -508,10 +487,9 @@
             this.btnReceiveFood.FillColor = System.Drawing.Color.DarkGreen;
             this.btnReceiveFood.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnReceiveFood.ForeColor = System.Drawing.Color.White;
-            this.btnReceiveFood.Location = new System.Drawing.Point(1303, 314);
-            this.btnReceiveFood.Margin = new System.Windows.Forms.Padding(6);
+            this.btnReceiveFood.Location = new System.Drawing.Point(652, 162);
             this.btnReceiveFood.Name = "btnReceiveFood";
-            this.btnReceiveFood.Size = new System.Drawing.Size(644, 93);
+            this.btnReceiveFood.Size = new System.Drawing.Size(322, 48);
             this.btnReceiveFood.TabIndex = 4;
             this.btnReceiveFood.Text = "Receive Food";
             this.btnReceiveFood.Click += new System.EventHandler(this.btnReceiveFood_Click);
@@ -527,10 +505,9 @@
             this.btnDonateFood.FillColor = System.Drawing.Color.DarkGreen;
             this.btnDonateFood.Font = new System.Drawing.Font("Segoe UI", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnDonateFood.ForeColor = System.Drawing.Color.White;
-            this.btnDonateFood.Location = new System.Drawing.Point(247, 314);
-            this.btnDonateFood.Margin = new System.Windows.Forms.Padding(6);
+            this.btnDonateFood.Location = new System.Drawing.Point(124, 162);
             this.btnDonateFood.Name = "btnDonateFood";
-            this.btnDonateFood.Size = new System.Drawing.Size(634, 93);
+            this.btnDonateFood.Size = new System.Drawing.Size(317, 48);
             this.btnDonateFood.TabIndex = 3;
             this.btnDonateFood.Text = "Donate Food";
             this.btnDonateFood.Click += new System.EventHandler(this.btnDonateFood_Click);
@@ -541,10 +518,9 @@
             this.lblFoodOptionsTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblFoodOptionsTitle.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFoodOptionsTitle.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblFoodOptionsTitle.Location = new System.Drawing.Point(140, 41);
-            this.lblFoodOptionsTitle.Margin = new System.Windows.Forms.Padding(6);
+            this.lblFoodOptionsTitle.Location = new System.Drawing.Point(70, 21);
             this.lblFoodOptionsTitle.Name = "lblFoodOptionsTitle";
-            this.lblFoodOptionsTitle.Size = new System.Drawing.Size(1706, 122);
+            this.lblFoodOptionsTitle.Size = new System.Drawing.Size(853, 63);
             this.lblFoodOptionsTitle.TabIndex = 0;
             this.lblFoodOptionsTitle.Text = "How Would You Like to Help?";
             // 
@@ -559,10 +535,9 @@
             this.pnlHowItWorks.Controls.Add(this.lblStep1Description);
             this.pnlHowItWorks.Controls.Add(this.lblStep1Title);
             this.pnlHowItWorks.Controls.Add(this.lblHowItWorksTitle);
-            this.pnlHowItWorks.Location = new System.Drawing.Point(0, 1910);
-            this.pnlHowItWorks.Margin = new System.Windows.Forms.Padding(6);
+            this.pnlHowItWorks.Location = new System.Drawing.Point(0, 986);
             this.pnlHowItWorks.Name = "pnlHowItWorks";
-            this.pnlHowItWorks.Size = new System.Drawing.Size(2400, 808);
+            this.pnlHowItWorks.Size = new System.Drawing.Size(1200, 417);
             this.pnlHowItWorks.TabIndex = 6;
             // 
             // guna2HtmlLabel10
@@ -570,10 +545,9 @@
             this.guna2HtmlLabel10.AutoSize = false;
             this.guna2HtmlLabel10.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel10.Font = new System.Drawing.Font("Segoe UI Semibold", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel10.Location = new System.Drawing.Point(94, 668);
-            this.guna2HtmlLabel10.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel10.Location = new System.Drawing.Point(47, 345);
             this.guna2HtmlLabel10.Name = "guna2HtmlLabel10";
-            this.guna2HtmlLabel10.Size = new System.Drawing.Size(1966, 93);
+            this.guna2HtmlLabel10.Size = new System.Drawing.Size(983, 48);
             this.guna2HtmlLabel10.TabIndex = 7;
             this.guna2HtmlLabel10.Text = "Send or receive food and help reduce food waste.";
             // 
@@ -581,8 +555,7 @@
             // 
             this.guna2HtmlLabel9.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel9.Font = new System.Drawing.Font("Segoe UI Semibold", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel9.Location = new System.Drawing.Point(88, 732);
-            this.guna2HtmlLabel9.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel9.Location = new System.Drawing.Point(44, 378);
             this.guna2HtmlLabel9.Name = "guna2HtmlLabel9";
             this.guna2HtmlLabel9.Size = new System.Drawing.Size(3, 2);
             this.guna2HtmlLabel9.TabIndex = 6;
@@ -593,10 +566,9 @@
             this.guna2HtmlLabel8.AutoSize = false;
             this.guna2HtmlLabel8.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel8.Font = new System.Drawing.Font("Segoe UI Semibold", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel8.Location = new System.Drawing.Point(84, 484);
-            this.guna2HtmlLabel8.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel8.Location = new System.Drawing.Point(42, 250);
             this.guna2HtmlLabel8.Name = "guna2HtmlLabel8";
-            this.guna2HtmlLabel8.Size = new System.Drawing.Size(1976, 87);
+            this.guna2HtmlLabel8.Size = new System.Drawing.Size(988, 45);
             this.guna2HtmlLabel8.TabIndex = 5;
             this.guna2HtmlLabel8.Text = "Donors list available food, while Receivers explore food donations.";
             // 
@@ -605,10 +577,9 @@
             this.guna2HtmlLabel7.AutoSize = false;
             this.guna2HtmlLabel7.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel7.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel7.Location = new System.Drawing.Point(24, 391);
-            this.guna2HtmlLabel7.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel7.Location = new System.Drawing.Point(12, 202);
             this.guna2HtmlLabel7.Name = "guna2HtmlLabel7";
-            this.guna2HtmlLabel7.Size = new System.Drawing.Size(974, 81);
+            this.guna2HtmlLabel7.Size = new System.Drawing.Size(487, 42);
             this.guna2HtmlLabel7.TabIndex = 4;
             this.guna2HtmlLabel7.Text = "02  SHARE OR FIND FOOD";
             this.guna2HtmlLabel7.Click += new System.EventHandler(this.guna2HtmlLabel7_Click);
@@ -618,10 +589,9 @@
             this.guna2HtmlLabel6.AutoSize = false;
             this.guna2HtmlLabel6.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel6.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel6.Location = new System.Drawing.Point(24, 568);
-            this.guna2HtmlLabel6.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel6.Location = new System.Drawing.Point(12, 293);
             this.guna2HtmlLabel6.Name = "guna2HtmlLabel6";
-            this.guna2HtmlLabel6.Size = new System.Drawing.Size(1364, 89);
+            this.guna2HtmlLabel6.Size = new System.Drawing.Size(682, 46);
             this.guna2HtmlLabel6.TabIndex = 3;
             this.guna2HtmlLabel6.Text = "03  CONNECT AND MAKE A DIFFERENCE";
             // 
@@ -630,10 +600,9 @@
             this.lblStep1Description.AutoSize = false;
             this.lblStep1Description.BackColor = System.Drawing.Color.Transparent;
             this.lblStep1Description.Font = new System.Drawing.Font("Segoe UI Semibold", 10.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblStep1Description.Location = new System.Drawing.Point(84, 300);
-            this.lblStep1Description.Margin = new System.Windows.Forms.Padding(6);
+            this.lblStep1Description.Location = new System.Drawing.Point(42, 155);
             this.lblStep1Description.Name = "lblStep1Description";
-            this.lblStep1Description.Size = new System.Drawing.Size(1874, 79);
+            this.lblStep1Description.Size = new System.Drawing.Size(937, 41);
             this.lblStep1Description.TabIndex = 2;
             this.lblStep1Description.Text = "Sign up and choose your role as a Donor or Receiver.";
             this.lblStep1Description.Click += new System.EventHandler(this.lblStep1Description_Click);
@@ -643,10 +612,9 @@
             this.lblStep1Title.AutoSize = false;
             this.lblStep1Title.BackColor = System.Drawing.Color.Transparent;
             this.lblStep1Title.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblStep1Title.Location = new System.Drawing.Point(24, 225);
-            this.lblStep1Title.Margin = new System.Windows.Forms.Padding(6);
+            this.lblStep1Title.Location = new System.Drawing.Point(12, 116);
             this.lblStep1Title.Name = "lblStep1Title";
-            this.lblStep1Title.Size = new System.Drawing.Size(892, 64);
+            this.lblStep1Title.Size = new System.Drawing.Size(446, 33);
             this.lblStep1Title.TabIndex = 1;
             this.lblStep1Title.Text = "01. Create an Account";
             this.lblStep1Title.Click += new System.EventHandler(this.lblStep1Title_Click);
@@ -657,10 +625,9 @@
             this.lblHowItWorksTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblHowItWorksTitle.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblHowItWorksTitle.ForeColor = System.Drawing.Color.DarkGreen;
-            this.lblHowItWorksTitle.Location = new System.Drawing.Point(84, 81);
-            this.lblHowItWorksTitle.Margin = new System.Windows.Forms.Padding(6);
+            this.lblHowItWorksTitle.Location = new System.Drawing.Point(42, 42);
             this.lblHowItWorksTitle.Name = "lblHowItWorksTitle";
-            this.lblHowItWorksTitle.Size = new System.Drawing.Size(1558, 132);
+            this.lblHowItWorksTitle.Size = new System.Drawing.Size(779, 68);
             this.lblHowItWorksTitle.TabIndex = 0;
             this.lblHowItWorksTitle.Text = "How Does FoodLoop Work?";
             // 
@@ -670,18 +637,16 @@
             this.pnlMission.Controls.Add(this.lblCopyright);
             this.pnlMission.Controls.Add(this.lblMissionDescription);
             this.pnlMission.Controls.Add(this.lblMissionTitle);
-            this.pnlMission.Location = new System.Drawing.Point(6, 2749);
-            this.pnlMission.Margin = new System.Windows.Forms.Padding(6);
+            this.pnlMission.Location = new System.Drawing.Point(3, 1419);
             this.pnlMission.Name = "pnlMission";
-            this.pnlMission.Size = new System.Drawing.Size(2400, 453);
+            this.pnlMission.Size = new System.Drawing.Size(1200, 234);
             this.pnlMission.TabIndex = 7;
             // 
             // lblCopyright
             // 
-            this.lblCopyright.Location = new System.Drawing.Point(6, 465);
-            this.lblCopyright.Margin = new System.Windows.Forms.Padding(6);
+            this.lblCopyright.Location = new System.Drawing.Point(3, 240);
             this.lblCopyright.Name = "lblCopyright";
-            this.lblCopyright.Size = new System.Drawing.Size(2376, 83);
+            this.lblCopyright.Size = new System.Drawing.Size(1188, 43);
             this.lblCopyright.TabIndex = 8;
             // 
             // lblMissionDescription
@@ -689,10 +654,9 @@
             this.lblMissionDescription.AutoSize = false;
             this.lblMissionDescription.BackColor = System.Drawing.Color.Transparent;
             this.lblMissionDescription.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblMissionDescription.Location = new System.Drawing.Point(72, 223);
-            this.lblMissionDescription.Margin = new System.Windows.Forms.Padding(6);
+            this.lblMissionDescription.Location = new System.Drawing.Point(36, 115);
             this.lblMissionDescription.Name = "lblMissionDescription";
-            this.lblMissionDescription.Size = new System.Drawing.Size(1624, 145);
+            this.lblMissionDescription.Size = new System.Drawing.Size(812, 75);
             this.lblMissionDescription.TabIndex = 1;
             this.lblMissionDescription.Text = "Our mission is to reduce food waste, support people in need, and build a caring c" +
     "ommunity where everyone can contribute to a better future.";
@@ -704,10 +668,9 @@
             this.lblMissionTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblMissionTitle.Font = new System.Drawing.Font("Segoe UI", 22.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblMissionTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(64)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
-            this.lblMissionTitle.Location = new System.Drawing.Point(62, 33);
-            this.lblMissionTitle.Margin = new System.Windows.Forms.Padding(6);
+            this.lblMissionTitle.Location = new System.Drawing.Point(31, 17);
             this.lblMissionTitle.Name = "lblMissionTitle";
-            this.lblMissionTitle.Size = new System.Drawing.Size(1354, 198);
+            this.lblMissionTitle.Size = new System.Drawing.Size(677, 102);
             this.lblMissionTitle.TabIndex = 0;
             this.lblMissionTitle.Text = "Our Mission";
             this.lblMissionTitle.Click += new System.EventHandler(this.lblMissionTitle_Click);
@@ -717,21 +680,20 @@
             this.guna2HtmlLabel11.AutoSize = false;
             this.guna2HtmlLabel11.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel11.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel11.Location = new System.Drawing.Point(822, 3228);
-            this.guna2HtmlLabel11.Margin = new System.Windows.Forms.Padding(6);
+            this.guna2HtmlLabel11.Location = new System.Drawing.Point(411, 1666);
             this.guna2HtmlLabel11.Name = "guna2HtmlLabel11";
-            this.guna2HtmlLabel11.Size = new System.Drawing.Size(1020, 132);
+            this.guna2HtmlLabel11.Size = new System.Drawing.Size(510, 68);
             this.guna2HtmlLabel11.TabIndex = 0;
             this.guna2HtmlLabel11.Text = "© 2026 FoodLoop. All rights reserved.\n";
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(16F, 31F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
             this.AutoScrollMinSize = new System.Drawing.Size(0, 1300);
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(2379, 1423);
+            this.ClientSize = new System.Drawing.Size(1162, 686);
             this.Controls.Add(this.guna2HtmlLabel11);
             this.Controls.Add(this.pnlMission);
             this.Controls.Add(this.pnlHowItWorks);
@@ -740,16 +702,14 @@
             this.Controls.Add(this.pnlHero);
             this.Controls.Add(this.pnlNavbar);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Margin = new System.Windows.Forms.Padding(6);
             this.MaximizeBox = false;
-            this.MaximumSize = new System.Drawing.Size(2368, 1468);
-            this.MinimumSize = new System.Drawing.Size(2368, 1468);
+            this.MaximumSize = new System.Drawing.Size(1193, 780);
+            this.MinimumSize = new System.Drawing.Size(968, 548);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = " FoodLoop";
             this.Load += new System.EventHandler(this.MainForm_Load);
             this.pnlNavbar.ResumeLayout(false);
-            this.pnlNavbar.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.guna2CirclePictureBox1)).EndInit();
             this.pnlHero.ResumeLayout(false);
             this.pnlAbout.ResumeLayout(false);

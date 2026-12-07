@@ -135,5 +135,10 @@ namespace FoodLoop
         {
 
         }
+
+        private void lblWasteCardDescription_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
