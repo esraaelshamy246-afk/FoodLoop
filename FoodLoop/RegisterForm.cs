@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using FoodLoop.Managers;
 
 namespace FoodLoop
 {
@@ -123,7 +124,7 @@ namespace FoodLoop
                 return;
             }
 
-            MessageBox.Show("Registration successful!");
+            MessageBox.Show("Registered successfully!");
             ActionHistory history = new ActionHistory();
             history.PushAction("User Registered: " + newUser.FullName);
 
