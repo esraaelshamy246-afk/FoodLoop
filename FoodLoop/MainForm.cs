@@ -14,6 +14,7 @@ namespace FoodLoop
     {
         private User currentUser;
 
+
         public MainForm(User user)
         {
             InitializeComponent();

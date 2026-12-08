@@ -100,7 +100,7 @@
             this.pnlNavbar.Controls.Add(this.lblLogo);
             this.pnlNavbar.Location = new System.Drawing.Point(0, 0);
             this.pnlNavbar.Name = "pnlNavbar";
-            this.pnlNavbar.Size = new System.Drawing.Size(1186, 120);
+            this.pnlNavbar.Size = new System.Drawing.Size(1203, 120);
             this.pnlNavbar.TabIndex = 0;
             // 
             // guna2CirclePictureBox1
@@ -109,7 +109,7 @@
             this.guna2CirclePictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("guna2CirclePictureBox1.Image")));
             this.guna2CirclePictureBox1.ImageRotate = 0F;
             this.guna2CirclePictureBox1.Location = new System.Drawing.Point(9, 18);
-            this.guna2CirclePictureBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.guna2CirclePictureBox1.Margin = new System.Windows.Forms.Padding(2);
             this.guna2CirclePictureBox1.Name = "guna2CirclePictureBox1";
             this.guna2CirclePictureBox1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             this.guna2CirclePictureBox1.Size = new System.Drawing.Size(54, 39);
@@ -124,7 +124,7 @@
             this.guna2Panel3.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(161)))), ((int)(((byte)(90)))));
             this.guna2Panel3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(161)))), ((int)(((byte)(90)))));
             this.guna2Panel3.Location = new System.Drawing.Point(58, 65);
-            this.guna2Panel3.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.guna2Panel3.Margin = new System.Windows.Forms.Padding(2);
             this.guna2Panel3.Name = "guna2Panel3";
             this.guna2Panel3.Size = new System.Drawing.Size(195, 5);
             this.guna2Panel3.TabIndex = 9;
@@ -136,7 +136,7 @@
             this.guna2HtmlLabel12.Font = new System.Drawing.Font("Century Gothic", 21.9F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.guna2HtmlLabel12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(233)))), ((int)(((byte)(161)))), ((int)(((byte)(90)))));
             this.guna2HtmlLabel12.Location = new System.Drawing.Point(171, 13);
-            this.guna2HtmlLabel12.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.guna2HtmlLabel12.Margin = new System.Windows.Forms.Padding(2);
             this.guna2HtmlLabel12.Name = "guna2HtmlLabel12";
             this.guna2HtmlLabel12.Size = new System.Drawing.Size(200, 60);
             this.guna2HtmlLabel12.TabIndex = 8;
@@ -248,7 +248,7 @@
             this.pnlHero.Controls.Add(this.guna2HtmlLabel1);
             this.pnlHero.Location = new System.Drawing.Point(0, 126);
             this.pnlHero.Name = "pnlHero";
-            this.pnlHero.Size = new System.Drawing.Size(1189, 329);
+            this.pnlHero.Size = new System.Drawing.Size(1203, 329);
             this.pnlHero.TabIndex = 1;
             // 
             // lblHeroNote
@@ -317,7 +317,7 @@
             this.pnlAbout.Controls.Add(this.lblAboutTitle);
             this.pnlAbout.Location = new System.Drawing.Point(0, 461);
             this.pnlAbout.Name = "pnlAbout";
-            this.pnlAbout.Size = new System.Drawing.Size(1186, 289);
+            this.pnlAbout.Size = new System.Drawing.Size(1203, 289);
             this.pnlAbout.TabIndex = 2;
             // 
             // guna2Panel2
@@ -460,7 +460,7 @@
             this.pnlFoodOptions.Controls.Add(this.lblFoodOptionsTitle);
             this.pnlFoodOptions.Location = new System.Drawing.Point(0, 756);
             this.pnlFoodOptions.Name = "pnlFoodOptions";
-            this.pnlFoodOptions.Size = new System.Drawing.Size(1189, 224);
+            this.pnlFoodOptions.Size = new System.Drawing.Size(1203, 224);
             this.pnlFoodOptions.TabIndex = 5;
             // 
             // lblFoodOptionsDescription
@@ -526,7 +526,6 @@
             // 
             // pnlHowItWorks
             // 
-            this.pnlHowItWorks.AutoScroll = true;
             this.pnlHowItWorks.Controls.Add(this.guna2HtmlLabel10);
             this.pnlHowItWorks.Controls.Add(this.guna2HtmlLabel9);
             this.pnlHowItWorks.Controls.Add(this.guna2HtmlLabel8);
@@ -680,9 +679,9 @@
             this.guna2HtmlLabel11.AutoSize = false;
             this.guna2HtmlLabel11.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel11.Font = new System.Drawing.Font("Segoe UI", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel11.Location = new System.Drawing.Point(411, 1666);
+            this.guna2HtmlLabel11.Location = new System.Drawing.Point(395, 1659);
             this.guna2HtmlLabel11.Name = "guna2HtmlLabel11";
-            this.guna2HtmlLabel11.Size = new System.Drawing.Size(510, 68);
+            this.guna2HtmlLabel11.Size = new System.Drawing.Size(510, 40);
             this.guna2HtmlLabel11.TabIndex = 0;
             this.guna2HtmlLabel11.Text = "© 2026 FoodLoop. All rights reserved.\n";
             // 
@@ -691,9 +690,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoScroll = true;
-            this.AutoScrollMinSize = new System.Drawing.Size(0, 1300);
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1162, 686);
+            this.ClientSize = new System.Drawing.Size(1225, 690);
             this.Controls.Add(this.guna2HtmlLabel11);
             this.Controls.Add(this.pnlMission);
             this.Controls.Add(this.pnlHowItWorks);
@@ -703,8 +701,6 @@
             this.Controls.Add(this.pnlNavbar);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
-            this.MaximumSize = new System.Drawing.Size(1193, 780);
-            this.MinimumSize = new System.Drawing.Size(968, 548);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = " FoodLoop";

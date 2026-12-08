@@ -100,6 +100,7 @@
     <Compile Include="AddDonations.Designer.cs">
       <DependentUpon>AddDonations.cs</DependentUpon>
     </Compile>
+    <Compile Include="DataStructures\RequestManager.cs" />
     <Compile Include="DonationStatus.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -120,9 +121,17 @@
     </Compile>
     <Compile Include="FoodRequest.cs" />
     <Compile Include="FoodSearchManager.cs" />
+    <Compile Include="ManageRequestsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManageRequestsForm.Designer.cs">
+      <DependentUpon>ManageRequestsForm.cs</DependentUpon>
+    </Compile>
     <Compile Include="Managers\FoodManager.cs" />
     <Compile Include="Managers\UserManager.cs" />
     <Compile Include="Models\FoodItem.cs" />
+    <Compile Include="Models\DonationRequest.cs" />
+    <Compile Include="Models\RequestStatus.cs" />
     <Compile Include="MyDonationsFormcs.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -179,6 +188,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManageRequestsForm.resx">
+      <DependentUpon>ManageRequestsForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="MyDonationsFormcs.resx">
       <DependentUpon>MyDonationsFormcs.cs</DependentUpon>
