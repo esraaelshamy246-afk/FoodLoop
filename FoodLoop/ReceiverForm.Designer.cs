@@ -220,7 +220,7 @@
             this.lplLoop.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(169)))), ((int)(((byte)(91)))));
             this.lplLoop.Location = new System.Drawing.Point(103, 100);
             this.lplLoop.Name = "lplLoop";
-            this.lplLoop.Size = new System.Drawing.Size(86, 40);
+            this.lplLoop.Size = new System.Drawing.Size(110, 50);
             this.lplLoop.TabIndex = 1;
             this.lplLoop.Text = "Loop";
             // 
@@ -230,9 +230,9 @@
             this.lablFood.BackColor = System.Drawing.Color.Transparent;
             this.lablFood.Font = new System.Drawing.Font("Segoe UI", 21.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lablFood.ForeColor = System.Drawing.Color.White;
-            this.lablFood.Location = new System.Drawing.Point(28, 100);
+            this.lablFood.Location = new System.Drawing.Point(6, 100);
             this.lablFood.Name = "lablFood";
-            this.lablFood.Size = new System.Drawing.Size(86, 40);
+            this.lablFood.Size = new System.Drawing.Size(110, 50);
             this.lablFood.TabIndex = 1;
             this.lablFood.Text = "Food";
             // 
@@ -254,7 +254,7 @@
             this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(75)))), ((int)(((byte)(45)))));
             this.lblTitle.Location = new System.Drawing.Point(235, 35);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(440, 50);
+            this.lblTitle.Size = new System.Drawing.Size(553, 62);
             this.lblTitle.TabIndex = 1;
             this.lblTitle.Text = "Discover Available Food";
             // 
@@ -265,7 +265,7 @@
             this.lblSubtitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(75)))), ((int)(((byte)(45)))));
             this.lblSubtitle.Location = new System.Drawing.Point(238, 95);
             this.lblSubtitle.Name = "lblSubtitle";
-            this.lblSubtitle.Size = new System.Drawing.Size(410, 25);
+            this.lblSubtitle.Size = new System.Drawing.Size(527, 32);
             this.lblSubtitle.TabIndex = 2;
             this.lblSubtitle.Text = "Find fresh food and make a difference today.";
             // 
@@ -297,7 +297,7 @@
             this.label1.ForeColor = System.Drawing.Color.Transparent;
             this.label1.Location = new System.Drawing.Point(43, 11);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(103, 21);
+            this.label1.Size = new System.Drawing.Size(127, 28);
             this.label1.TabIndex = 0;
             this.label1.Text = "Search Food";
             // 
@@ -346,6 +346,7 @@
             this.txtSearch.ForeColor = System.Drawing.Color.White;
             this.txtSearch.HoverState.BorderColor = System.Drawing.Color.FromArgb(((int)(((byte)(94)))), ((int)(((byte)(148)))), ((int)(((byte)(255)))));
             this.txtSearch.Location = new System.Drawing.Point(300, 22);
+            this.txtSearch.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.txtSearch.Name = "txtSearch";
             this.txtSearch.PlaceholderText = "Enter food name....";
             this.txtSearch.SelectedText = "";
@@ -361,7 +362,7 @@
             "Location"});
             this.cboSearchBy.Location = new System.Drawing.Point(130, 25);
             this.cboSearchBy.Name = "cboSearchBy";
-            this.cboSearchBy.Size = new System.Drawing.Size(150, 23);
+            this.cboSearchBy.Size = new System.Drawing.Size(150, 28);
             this.cboSearchBy.TabIndex = 1;
             // 
             // lblSearchBy
@@ -371,7 +372,7 @@
             this.lblSearchBy.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(75)))), ((int)(((byte)(45)))));
             this.lblSearchBy.Location = new System.Drawing.Point(20, 28);
             this.lblSearchBy.Name = "lblSearchBy";
-            this.lblSearchBy.Size = new System.Drawing.Size(92, 21);
+            this.lblSearchBy.Size = new System.Drawing.Size(116, 28);
             this.lblSearchBy.TabIndex = 0;
             this.lblSearchBy.Text = "Search By :";
             // 
@@ -393,7 +394,7 @@
             this.labFood.ForeColor = System.Drawing.Color.White;
             this.labFood.Location = new System.Drawing.Point(43, 6);
             this.labFood.Name = "labFood";
-            this.labFood.Size = new System.Drawing.Size(133, 21);
+            this.labFood.Size = new System.Drawing.Size(164, 28);
             this.labFood.TabIndex = 0;
             this.labFood.Text = "Food Categories";
             // 
@@ -552,7 +553,7 @@
             this.lblAvail.ForeColor = System.Drawing.Color.White;
             this.lblAvail.Location = new System.Drawing.Point(43, 14);
             this.lblAvail.Name = "lblAvail";
-            this.lblAvail.Size = new System.Drawing.Size(124, 21);
+            this.lblAvail.Size = new System.Drawing.Size(152, 28);
             this.lblAvail.TabIndex = 0;
             this.lblAvail.Text = "Available Food";
             this.lblAvail.Click += new System.EventHandler(this.lblAvail_Click);
@@ -568,7 +569,7 @@
             // 
             // ReceiverForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 15F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(238)))), ((int)(((byte)(223)))));
             this.ClientSize = new System.Drawing.Size(1264, 786);
