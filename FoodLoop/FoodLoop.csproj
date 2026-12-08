@@ -112,6 +112,14 @@
     <Compile Include="DonorForm.Designer.cs">
       <DependentUpon>DonorForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="FoodCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FoodCard.Designer.cs">
+      <DependentUpon>FoodCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FoodRequest.cs" />
+    <Compile Include="FoodSearchManager.cs" />
     <Compile Include="Managers\FoodManager.cs" />
     <Compile Include="Managers\UserManager.cs" />
     <Compile Include="Models\FoodItem.cs" />
@@ -150,6 +158,10 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <None Include="Resources\bread.jpg" />
+    <None Include="Resources\salad.jpg" />
+    <None Include="Resources\pizza.jpg" />
+    <None Include="Resources\pizza.bmp" />
     <EmbeddedResource Include="AddDonations.resx">
       <DependentUpon>AddDonations.cs</DependentUpon>
     </EmbeddedResource>
@@ -158,6 +170,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="DonorForm.resx">
       <DependentUpon>DonorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FoodCard.resx">
+      <DependentUpon>FoodCard.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="LoginForm1.resx">
       <DependentUpon>LoginForm1.cs</DependentUpon>
@@ -178,6 +193,9 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="ReceiverForm.resx">
+      <DependentUpon>ReceiverForm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="RegisterForm.resx">
       <DependentUpon>RegisterForm.cs</DependentUpon>
     </EmbeddedResource>
