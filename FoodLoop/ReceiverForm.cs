@@ -112,13 +112,8 @@ namespace FoodLoop
 
         private void btnMyRequests_Click(object sender, EventArgs e)
         {
-            ShowRequests("My Requests",
-                RequestStore.Requests.Where(r => r.Status == "Pending").ToList());
-        }
-
-        private void btnHistory_Click(object sender, EventArgs e)
-        {
-            ShowRequests("Request History", RequestStore.Requests.ToList());
+            ManageRequestsForm form = new ManageRequestsForm();
+            form.Show();
         }
 
         private void label1_Click(object sender, EventArgs e)
@@ -213,6 +208,11 @@ namespace FoodLoop
             {
                 Application.Restart();
             }
+        }
+
+        private void ReceiverForm_Load_1(object sender, EventArgs e)
+        {
+
         }
     }
 }

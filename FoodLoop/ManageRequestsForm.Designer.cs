@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
-            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle11 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle12 = new System.Windows.Forms.DataGridViewCellStyle();
             this.pnl1Sidebar = new System.Windows.Forms.Panel();
             this.btnLogout = new System.Windows.Forms.Button();
             this.btnHistory = new System.Windows.Forms.Button();
@@ -53,20 +53,19 @@
             this.panel5 = new System.Windows.Forms.Panel();
             this.label8 = new System.Windows.Forms.Label();
             this.dgvRequests = new System.Windows.Forms.DataGridView();
+            this.colFood = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colLocation = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.colStatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.btnApprrove = new System.Windows.Forms.Button();
             this.btnReject = new System.Windows.Forms.Button();
             this.lblRecentRequests = new System.Windows.Forms.Label();
             this.txtSearch = new System.Windows.Forms.TextBox();
             this.btnRefresh = new System.Windows.Forms.Button();
-            this.colFood = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colLocation = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colDate = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            this.colStatus = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.pnl1Sidebar.SuspendLayout();
             this.pnl1Total1.SuspendLayout();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
-            this.panel3.SuspendLayout();
             this.panel4.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRequests)).BeginInit();
             this.SuspendLayout();
@@ -84,7 +83,7 @@
             this.pnl1Sidebar.Controls.Add(this.lbl1Logo);
             this.pnl1Sidebar.Location = new System.Drawing.Point(0, -1);
             this.pnl1Sidebar.Name = "pnl1Sidebar";
-            this.pnl1Sidebar.Size = new System.Drawing.Size(220, 708);
+            this.pnl1Sidebar.Size = new System.Drawing.Size(241, 708);
             this.pnl1Sidebar.TabIndex = 0;
             this.pnl1Sidebar.Paint += new System.Windows.Forms.PaintEventHandler(this.pnl1Sidebar_Paint);
             // 
@@ -95,7 +94,7 @@
             this.btnLogout.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLogout.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold);
             this.btnLogout.ForeColor = System.Drawing.Color.White;
-            this.btnLogout.Location = new System.Drawing.Point(15, 650);
+            this.btnLogout.Location = new System.Drawing.Point(17, 650);
             this.btnLogout.Name = "btnLogout";
             this.btnLogout.Size = new System.Drawing.Size(190, 45);
             this.btnLogout.TabIndex = 4;
@@ -117,7 +116,6 @@
             this.btnHistory.Text = "◷ History";
             this.btnHistory.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnHistory.UseVisualStyleBackColor = false;
-            this.btnHistory.Click += new System.EventHandler(this.btnFood_Click);
             // 
             // btnFood
             // 
@@ -137,7 +135,7 @@
             // 
             // btnRequests
             // 
-            this.btnRequests.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(66)))), ((int)(((byte)(79)))), ((int)(((byte)(42)))));
+            this.btnRequests.BackColor = System.Drawing.Color.DarkOliveGreen;
             this.btnRequests.FlatAppearance.BorderSize = 0;
             this.btnRequests.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnRequests.Font = new System.Drawing.Font("Segoe UI Semibold", 10F, System.Drawing.FontStyle.Bold);
@@ -174,7 +172,6 @@
             this.btnDashboard.Text = "▦ Dashboard";
             this.btnDashboard.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.btnDashboard.UseVisualStyleBackColor = false;
-            this.btnDashboard.Click += new System.EventHandler(this.btnDashboard_Click);
             // 
             // lbl1Logo
             // 
@@ -193,7 +190,7 @@
             this.pnl1Total1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.pnl1Total1.Controls.Add(this.lblTotal);
             this.pnl1Total1.Controls.Add(this.label1);
-            this.pnl1Total1.Location = new System.Drawing.Point(238, 114);
+            this.pnl1Total1.Location = new System.Drawing.Point(273, 114);
             this.pnl1Total1.Name = "pnl1Total1";
             this.pnl1Total1.Padding = new System.Windows.Forms.Padding(0, 0, 0, 15);
             this.pnl1Total1.Size = new System.Drawing.Size(270, 110);
@@ -228,7 +225,7 @@
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel1.Controls.Add(this.lblPending);
             this.panel1.Controls.Add(this.label3);
-            this.panel1.Location = new System.Drawing.Point(534, 114);
+            this.panel1.Location = new System.Drawing.Point(569, 114);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(270, 110);
             this.panel1.TabIndex = 3;
@@ -260,7 +257,7 @@
             this.panel2.BackColor = System.Drawing.Color.White;
             this.panel2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel2.Controls.Add(this.panel3);
-            this.panel2.Location = new System.Drawing.Point(829, 114);
+            this.panel2.Location = new System.Drawing.Point(865, 114);
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(270, 110);
             this.panel2.TabIndex = 4;
@@ -269,10 +266,9 @@
             // 
             this.panel3.BackColor = System.Drawing.Color.White;
             this.panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel3.Controls.Add(this.panel4);
-            this.panel3.Location = new System.Drawing.Point(-1, -1);
+            this.panel3.Location = new System.Drawing.Point(35, -1);
             this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(270, 110);
+            this.panel3.Size = new System.Drawing.Size(234, 110);
             this.panel3.TabIndex = 5;
             // 
             // panel4
@@ -281,7 +277,7 @@
             this.panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.panel4.Controls.Add(this.lblApproved);
             this.panel4.Controls.Add(this.label5);
-            this.panel4.Location = new System.Drawing.Point(-1, -1);
+            this.panel4.Location = new System.Drawing.Point(865, 114);
             this.panel4.Name = "panel4";
             this.panel4.Size = new System.Drawing.Size(270, 110);
             this.panel4.TabIndex = 5;
@@ -313,7 +309,7 @@
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("Segoe UI", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(53)))), ((int)(((byte)(63)))), ((int)(((byte)(23)))));
-            this.label7.Location = new System.Drawing.Point(241, 22);
+            this.label7.Location = new System.Drawing.Point(266, 22);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(341, 45);
             this.label7.TabIndex = 5;
@@ -322,7 +318,7 @@
             // panel5
             // 
             this.panel5.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(132)))), ((int)(((byte)(145)))), ((int)(((byte)(120)))));
-            this.panel5.Location = new System.Drawing.Point(238, 98);
+            this.panel5.Location = new System.Drawing.Point(273, 98);
             this.panel5.Name = "panel5";
             this.panel5.Size = new System.Drawing.Size(862, 1);
             this.panel5.TabIndex = 6;
@@ -332,7 +328,7 @@
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Segoe UI Semibold", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(53)))), ((int)(((byte)(63)))), ((int)(((byte)(23)))));
-            this.label8.Location = new System.Drawing.Point(300, 68);
+            this.label8.Location = new System.Drawing.Point(311, 68);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(264, 23);
             this.label8.TabIndex = 7;
@@ -343,30 +339,30 @@
             this.dgvRequests.AllowUserToAddRows = false;
             this.dgvRequests.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvRequests.BackgroundColor = System.Drawing.Color.White;
-            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(75)))), ((int)(((byte)(38)))));
-            dataGridViewCellStyle1.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            dataGridViewCellStyle1.ForeColor = System.Drawing.Color.White;
-            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
-            this.dgvRequests.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle11.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle11.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(75)))), ((int)(((byte)(38)))));
+            dataGridViewCellStyle11.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle11.ForeColor = System.Drawing.Color.White;
+            dataGridViewCellStyle11.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle11.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle11.WrapMode = System.Windows.Forms.DataGridViewTriState.True;
+            this.dgvRequests.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle11;
             this.dgvRequests.ColumnHeadersHeight = 40;
             this.dgvRequests.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.colFood,
             this.colLocation,
             this.colDate,
             this.colStatus});
-            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = System.Drawing.Color.White;
-            dataGridViewCellStyle2.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            dataGridViewCellStyle2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(55)))), ((int)(((byte)(45)))));
-            dataGridViewCellStyle2.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(235)))), ((int)(((byte)(220)))));
-            dataGridViewCellStyle2.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(65)))), ((int)(((byte)(40)))));
-            dataGridViewCellStyle2.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
-            this.dgvRequests.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle12.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle12.BackColor = System.Drawing.Color.White;
+            dataGridViewCellStyle12.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle12.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(55)))), ((int)(((byte)(45)))));
+            dataGridViewCellStyle12.SelectionBackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(235)))), ((int)(((byte)(220)))));
+            dataGridViewCellStyle12.SelectionForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(65)))), ((int)(((byte)(40)))));
+            dataGridViewCellStyle12.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvRequests.DefaultCellStyle = dataGridViewCellStyle12;
             this.dgvRequests.EnableHeadersVisualStyles = false;
-            this.dgvRequests.Location = new System.Drawing.Point(246, 285);
+            this.dgvRequests.Location = new System.Drawing.Point(274, 285);
             this.dgvRequests.Name = "dgvRequests";
             this.dgvRequests.ReadOnly = true;
             this.dgvRequests.RowHeadersVisible = false;
@@ -376,73 +372,6 @@
             this.dgvRequests.Size = new System.Drawing.Size(849, 300);
             this.dgvRequests.TabIndex = 8;
             this.dgvRequests.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvRequests_CellContentClick);
-            // 
-            // btnApprrove
-            // 
-            this.btnApprrove.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(132)))), ((int)(((byte)(86)))));
-            this.btnApprrove.FlatAppearance.BorderSize = 0;
-            this.btnApprrove.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnApprrove.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.btnApprrove.ForeColor = System.Drawing.Color.White;
-            this.btnApprrove.Location = new System.Drawing.Point(304, 615);
-            this.btnApprrove.Name = "btnApprrove";
-            this.btnApprrove.Size = new System.Drawing.Size(271, 35);
-            this.btnApprrove.TabIndex = 9;
-            this.btnApprrove.Text = "✔Aprrove";
-            this.btnApprrove.UseVisualStyleBackColor = false;
-            this.btnApprrove.Click += new System.EventHandler(this.btnAprrove_Click);
-            // 
-            // btnReject
-            // 
-            this.btnReject.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(201)))), ((int)(((byte)(75)))), ((int)(((byte)(80)))));
-            this.btnReject.FlatAppearance.BorderSize = 0;
-            this.btnReject.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnReject.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.btnReject.ForeColor = System.Drawing.Color.White;
-            this.btnReject.Location = new System.Drawing.Point(760, 615);
-            this.btnReject.Name = "btnReject";
-            this.btnReject.Size = new System.Drawing.Size(271, 35);
-            this.btnReject.TabIndex = 10;
-            this.btnReject.Text = "✘ Reject";
-            this.btnReject.UseVisualStyleBackColor = false;
-            this.btnReject.Click += new System.EventHandler(this.btnReject_Click);
-            // 
-            // lblRecentRequests
-            // 
-            this.lblRecentRequests.AutoSize = true;
-            this.lblRecentRequests.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
-            this.lblRecentRequests.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(68)))), ((int)(((byte)(35)))));
-            this.lblRecentRequests.Location = new System.Drawing.Point(244, 245);
-            this.lblRecentRequests.Name = "lblRecentRequests";
-            this.lblRecentRequests.Size = new System.Drawing.Size(264, 37);
-            this.lblRecentRequests.TabIndex = 11;
-            this.lblRecentRequests.Text = "🌎Recent Requests";
-            this.lblRecentRequests.Click += new System.EventHandler(this.lblRecentRequests_Click);
-            // 
-            // txtSearch
-            // 
-            this.txtSearch.BackColor = System.Drawing.Color.White;
-            this.txtSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.txtSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(120)))), ((int)(((byte)(120)))));
-            this.txtSearch.Location = new System.Drawing.Point(841, 245);
-            this.txtSearch.Name = "txtSearch";
-            this.txtSearch.Size = new System.Drawing.Size(250, 30);
-            this.txtSearch.TabIndex = 12;
-            this.txtSearch.Text = "⌕ Search Requests";
-            // 
-            // btnRefresh
-            // 
-            this.btnRefresh.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(235)))), ((int)(((byte)(210)))));
-            this.btnRefresh.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.btnRefresh.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(68)))), ((int)(((byte)(35)))));
-            this.btnRefresh.Location = new System.Drawing.Point(607, 665);
-            this.btnRefresh.Name = "btnRefresh";
-            this.btnRefresh.Size = new System.Drawing.Size(120, 40);
-            this.btnRefresh.TabIndex = 13;
-            this.btnRefresh.Text = "⟳ Refresh";
-            this.btnRefresh.UseVisualStyleBackColor = false;
-            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click_1);
             // 
             // colFood
             // 
@@ -476,12 +405,80 @@
             this.colStatus.Name = "colStatus";
             this.colStatus.ReadOnly = true;
             // 
+            // btnApprrove
+            // 
+            this.btnApprrove.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(39)))), ((int)(((byte)(132)))), ((int)(((byte)(86)))));
+            this.btnApprrove.FlatAppearance.BorderSize = 0;
+            this.btnApprrove.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnApprrove.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.btnApprrove.ForeColor = System.Drawing.Color.White;
+            this.btnApprrove.Location = new System.Drawing.Point(343, 615);
+            this.btnApprrove.Name = "btnApprrove";
+            this.btnApprrove.Size = new System.Drawing.Size(271, 35);
+            this.btnApprrove.TabIndex = 9;
+            this.btnApprrove.Text = "✔Aprrove";
+            this.btnApprrove.UseVisualStyleBackColor = false;
+            this.btnApprrove.Click += new System.EventHandler(this.btnAprrove_Click);
+            // 
+            // btnReject
+            // 
+            this.btnReject.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(201)))), ((int)(((byte)(75)))), ((int)(((byte)(80)))));
+            this.btnReject.FlatAppearance.BorderSize = 0;
+            this.btnReject.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnReject.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.btnReject.ForeColor = System.Drawing.Color.White;
+            this.btnReject.Location = new System.Drawing.Point(799, 615);
+            this.btnReject.Name = "btnReject";
+            this.btnReject.Size = new System.Drawing.Size(271, 35);
+            this.btnReject.TabIndex = 10;
+            this.btnReject.Text = "✘ Reject";
+            this.btnReject.UseVisualStyleBackColor = false;
+            this.btnReject.Click += new System.EventHandler(this.btnReject_Click);
+            // 
+            // lblRecentRequests
+            // 
+            this.lblRecentRequests.AutoSize = true;
+            this.lblRecentRequests.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.lblRecentRequests.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(68)))), ((int)(((byte)(35)))));
+            this.lblRecentRequests.Location = new System.Drawing.Point(268, 245);
+            this.lblRecentRequests.Name = "lblRecentRequests";
+            this.lblRecentRequests.Size = new System.Drawing.Size(264, 37);
+            this.lblRecentRequests.TabIndex = 11;
+            this.lblRecentRequests.Text = "🌎Recent Requests";
+            this.lblRecentRequests.Click += new System.EventHandler(this.lblRecentRequests_Click);
+            // 
+            // txtSearch
+            // 
+            this.txtSearch.BackColor = System.Drawing.Color.White;
+            this.txtSearch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtSearch.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.txtSearch.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(120)))), ((int)(((byte)(120)))), ((int)(((byte)(120)))));
+            this.txtSearch.Location = new System.Drawing.Point(873, 245);
+            this.txtSearch.Name = "txtSearch";
+            this.txtSearch.Size = new System.Drawing.Size(250, 30);
+            this.txtSearch.TabIndex = 12;
+            this.txtSearch.Text = "⌕ Search Requests";
+            // 
+            // btnRefresh
+            // 
+            this.btnRefresh.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(235)))), ((int)(((byte)(210)))));
+            this.btnRefresh.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.btnRefresh.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(45)))), ((int)(((byte)(68)))), ((int)(((byte)(35)))));
+            this.btnRefresh.Location = new System.Drawing.Point(646, 662);
+            this.btnRefresh.Name = "btnRefresh";
+            this.btnRefresh.Size = new System.Drawing.Size(120, 40);
+            this.btnRefresh.TabIndex = 13;
+            this.btnRefresh.Text = "⟳ Refresh";
+            this.btnRefresh.UseVisualStyleBackColor = false;
+            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click_1);
+            // 
             // ManageRequestsForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(221)))), ((int)(((byte)(235)))), ((int)(((byte)(210)))));
-            this.ClientSize = new System.Drawing.Size(1120, 708);
+            this.ClientSize = new System.Drawing.Size(1181, 708);
+            this.Controls.Add(this.panel4);
             this.Controls.Add(this.btnRefresh);
             this.Controls.Add(this.txtSearch);
             this.Controls.Add(this.lblRecentRequests);
@@ -505,7 +502,6 @@
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             this.panel2.ResumeLayout(false);
-            this.panel3.ResumeLayout(false);
             this.panel4.ResumeLayout(false);
             this.panel4.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvRequests)).EndInit();

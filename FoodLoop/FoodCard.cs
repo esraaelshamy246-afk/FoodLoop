@@ -64,7 +64,8 @@ namespace FoodLoop
                 RequestStore.Requests.Add(new FoodRequest
                 {
                     Food = currentFood,
-                    RequestDate = DateTime.Now
+                    RequestDate = DateTime.Now,
+                    Status = "Pending"
                 });
 
                 MessageBox.Show("Request sent!");

@@ -33,7 +33,6 @@
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.lblTagline = new System.Windows.Forms.Label();
-            this.btnHistory = new Guna.UI2.WinForms.Guna2Button();
             this.btnLogout = new Guna.UI2.WinForms.Guna2Button();
             this.btnMyRequests = new Guna.UI2.WinForms.Guna2Button();
             this.ptnBrowse = new Guna.UI2.WinForms.Guna2Button();
@@ -80,7 +79,6 @@
             this.pnlsidebar.Controls.Add(this.pictureBox2);
             this.pnlsidebar.Controls.Add(this.pictureBox1);
             this.pnlsidebar.Controls.Add(this.lblTagline);
-            this.pnlsidebar.Controls.Add(this.btnHistory);
             this.pnlsidebar.Controls.Add(this.btnLogout);
             this.pnlsidebar.Controls.Add(this.btnMyRequests);
             this.pnlsidebar.Controls.Add(this.ptnBrowse);
@@ -127,28 +125,6 @@
             this.lblTagline.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             this.lblTagline.Click += new System.EventHandler(this.label1_Click);
             // 
-            // btnHistory
-            // 
-            this.btnHistory.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(75)))), ((int)(((byte)(45)))));
-            this.btnHistory.BorderColor = System.Drawing.Color.WhiteSmoke;
-            this.btnHistory.BorderRadius = 20;
-            this.btnHistory.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
-            this.btnHistory.CheckedState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(169)))), ((int)(((byte)(91)))));
-            this.btnHistory.CheckedState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(75)))), ((int)(((byte)(45)))));
-            this.btnHistory.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnHistory.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnHistory.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnHistory.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnHistory.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(90)))), ((int)(((byte)(58)))));
-            this.btnHistory.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold);
-            this.btnHistory.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnHistory.Location = new System.Drawing.Point(10, 333);
-            this.btnHistory.Name = "btnHistory";
-            this.btnHistory.Size = new System.Drawing.Size(190, 50);
-            this.btnHistory.TabIndex = 4;
-            this.btnHistory.Text = "Request History";
-            this.btnHistory.Click += new System.EventHandler(this.btnHistory_Click);
-            // 
             // btnLogout
             // 
             this.btnLogout.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(47)))), ((int)(((byte)(75)))), ((int)(((byte)(45)))));
@@ -163,7 +139,7 @@
             this.btnLogout.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(60)))), ((int)(((byte)(90)))), ((int)(((byte)(58)))));
             this.btnLogout.Font = new System.Drawing.Font("Segoe UI Black", 11.25F, System.Drawing.FontStyle.Bold);
             this.btnLogout.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.btnLogout.Location = new System.Drawing.Point(10, 398);
+            this.btnLogout.Location = new System.Drawing.Point(10, 335);
             this.btnLogout.Name = "btnLogout";
             this.btnLogout.Size = new System.Drawing.Size(190, 50);
             this.btnLogout.TabIndex = 3;
@@ -590,6 +566,7 @@
             this.Name = "ReceiverForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "ReceiverForm";
+            this.Load += new System.EventHandler(this.ReceiverForm_Load_1);
             this.pnlsidebar.ResumeLayout(false);
             this.pnlsidebar.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
@@ -617,7 +594,6 @@
         private System.Windows.Forms.Label lablFood;
         private System.Windows.Forms.Label lplLoop;
         private Guna.UI2.WinForms.Guna2Button ptnBrowse;
-        private Guna.UI2.WinForms.Guna2Button btnHistory;
         private Guna.UI2.WinForms.Guna2Button btnLogout;
         private Guna.UI2.WinForms.Guna2Button btnMyRequests;
         private System.Windows.Forms.Label lblTagline;

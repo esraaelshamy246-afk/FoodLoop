@@ -1,19 +1,19 @@
-﻿using FoodLoop.Managers;
+﻿
+using FoodLoop.Managers;
 using FoodLoop.Models;
 using System;
 using System.Drawing;
+using System.Linq;
 using System.Windows.Forms;
 
 namespace FoodLoop
 {
     public partial class ManageRequestsForm : Form
     {
-        private RequestManager requestManager;
         private FoodManager foodManager;
+        private MyDonationsFormcs donationsForm;
 
-        public ManageRequestsForm(
-            RequestManager requestManager,
-            FoodManager foodManager)
+        public ManageRequestsForm(FoodManager foodManager)
         {
             InitializeComponent();
 
@@ -21,7 +21,6 @@ namespace FoodLoop
             this.MaximizeBox = false;
             this.MinimizeBox = true;
 
-            this.requestManager = requestManager;
             this.foodManager = foodManager;
 
             SetupGridColumns();
@@ -46,22 +45,28 @@ namespace FoodLoop
         }
 
         public ManageRequestsForm()
-            : this(new RequestManager(), new FoodManager())
+            : this(new FoodManager())
         {
         }
 
         private void SetupGridColumns()
         {
-            dgvRequests.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvRequests.AutoSizeColumnsMode =
+                DataGridViewAutoSizeColumnsMode.Fill;
+
             dgvRequests.AllowUserToResizeColumns = false;
             dgvRequests.AllowUserToResizeRows = false;
             dgvRequests.RowHeadersVisible = false;
 
-            foreach (DataGridViewColumn col in dgvRequests.Columns)
-            {
-                col.AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
-                col.MinimumWidth = 80;
-            }
+            dgvRequests.Columns["colFood"].FillWeight = 25;
+            dgvRequests.Columns["colLocation"].FillWeight = 25;
+            dgvRequests.Columns["colDate"].FillWeight = 25;
+            dgvRequests.Columns["colStatus"].FillWeight = 25;
+
+            dgvRequests.AutoSizeRowsMode =
+                DataGridViewAutoSizeRowsMode.None;
+
+            dgvRequests.ScrollBars = ScrollBars.Both;
         }
 
         private void SetupSearchBox()
@@ -92,17 +97,14 @@ namespace FoodLoop
         {
             dgvRequests.Rows.Clear();
 
-            foreach (DonationRequest request in requestManager.GetAllRequests())
+            foreach (FoodRequest request in RequestStore.Requests)
             {
-                FoodItem food =
-                    foodManager.FindFoodById(request.FoodId);
-
-                string foodName = food != null
-                    ? food.Name
+                string foodName = request.Food != null
+                    ? request.Food.Name
                     : "Unknown";
 
-                string location = food != null
-                    ? food.Location
+                string location = request.Food != null
+                    ? request.Food.Location
                     : "Unknown";
 
                 int rowIndex = dgvRequests.Rows.Add(
@@ -112,7 +114,7 @@ namespace FoodLoop
                     request.Status
                 );
 
-                dgvRequests.Rows[rowIndex].Tag = request.RequestId;
+                dgvRequests.Rows[rowIndex].Tag = request;
             }
 
             ApplySearch();
@@ -121,13 +123,17 @@ namespace FoodLoop
         private void UpdateStatistics()
         {
             lblTotal.Text =
-                requestManager.GetTotalRequests().ToString();
+                RequestStore.Requests.Count.ToString();
 
             lblPending.Text =
-                requestManager.GetPendingCount().ToString();
+                RequestStore.Requests.Count(
+                    r => r.Status == "Pending"
+                ).ToString();
 
             lblApproved.Text =
-                requestManager.GetApprovedCount().ToString();
+                RequestStore.Requests.Count(
+                    r => r.Status == "Approved"
+                ).ToString();
         }
 
         private void btnApprove_Click(object sender, EventArgs e)
@@ -138,13 +144,15 @@ namespace FoodLoop
                 return;
             }
 
-            int requestId = Convert.ToInt32(
-                dgvRequests.SelectedRows[0].Tag
-            );
+            FoodRequest request =
+                dgvRequests.SelectedRows[0].Tag as FoodRequest;
 
-            if (requestManager.ApproveRequest(requestId))
+            if (request != null && request.Status == "Pending")
             {
+                request.Status = "Approved";
+
                 MessageBox.Show("Request approved successfully!");
+
                 LoadRequests();
                 UpdateStatistics();
             }
@@ -162,13 +170,15 @@ namespace FoodLoop
                 return;
             }
 
-            int requestId = Convert.ToInt32(
-                dgvRequests.SelectedRows[0].Tag
-            );
+            FoodRequest request =
+                dgvRequests.SelectedRows[0].Tag as FoodRequest;
 
-            if (requestManager.RejectRequest(requestId))
+            if (request != null && request.Status == "Pending")
             {
+                request.Status = "Rejected";
+
                 MessageBox.Show("Request rejected successfully!");
+
                 LoadRequests();
                 UpdateStatistics();
             }
@@ -193,8 +203,11 @@ namespace FoodLoop
         {
             string search = txtSearch.Text.Trim().ToLower();
 
-            if (search == "🔍 search requests" || search == "search requests")
+            if (search == "🔍 search requests" ||
+                search == "search requests")
+            {
                 search = "";
+            }
 
             foreach (DataGridViewRow row in dgvRequests.Rows)
             {
@@ -217,7 +230,6 @@ namespace FoodLoop
         {
             DonorForm form = new DonorForm();
             form.Show();
-            this.Hide();
         }
 
         private void btnRequests_Click(object sender, EventArgs e)
@@ -228,21 +240,32 @@ namespace FoodLoop
 
         private void btnFood_Click(object sender, EventArgs e)
         {
-            MyDonationsFormcs form = new MyDonationsFormcs();
-            form.Show();
-            this.Hide();
+            if (donationsForm == null || donationsForm.IsDisposed)
+            {
+                donationsForm = new MyDonationsFormcs();
+
+                donationsForm.FormClosed += (s, args) =>
+                {
+                    donationsForm = null;
+                };
+
+                donationsForm.Show();
+            }
+            else
+            {
+                donationsForm.Activate();
+            }
         }
 
         private void btnHistory_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("History page is coming soon.");
         }
 
         private void btnLogout_Click(object sender, EventArgs e)
         {
-           LoginForm1 form = new LoginForm1();
+            LoginForm1 form = new LoginForm1();
             form.Show();
-            this.Hide();
+            this.Close();
         }
 
         private void pnl1Sidebar_Paint(object sender, PaintEventArgs e)
@@ -253,7 +276,8 @@ namespace FoodLoop
         {
         }
 
-        private void dgvRequests_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        private void dgvRequests_CellContentClick(
+            object sender, DataGridViewCellEventArgs e)
         {
         }
 
